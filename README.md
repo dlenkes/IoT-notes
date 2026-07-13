@@ -1,0 +1,3 @@
+This is (mostly) created, so I won't forget what I did / lose these files.
+
+But it can come handy for some other folks too, so why not share...
